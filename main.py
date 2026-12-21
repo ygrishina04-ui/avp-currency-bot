@@ -60,37 +60,3 @@ CHINA_KOREA_ARRIVAL_COLUMN = "Дата прибытия в порт перегр
 CHINA_EXIT_PLAN_COLUMN = "ПЛАН выхода из порта перегруза"
 CHINA_EXIT_FACT_COLUMN = "ФАКТ выхода из порта перегруза"
 RUSSIA_ARRIVAL_PLAN_COLUMN = "ПЛАН прибытия в РФ"
-RUSSIA_ARRIVAL_FACT_COLUMN = "ФАКТ прибытия в РФ"
-RELEASE_DATE_COLUMN = "ВЫПУСК ДАТА"
-
-# Все даты, изменения которых отслеживаются.
-# Удаление/очистка значения клиенту не отправляется.
-TRACKED_COLUMNS = {
-    YARD_PLAN_COLUMN: ("Плановая дата доставки на ярд", "plan"),
-    YARD_FACT_COLUMN: ("Автомобиль доставлен на ярд", "fact"),
-    JAPAN_EXIT_PLAN_COLUMN: ("Плановая дата выхода из Японии", "plan"),
-    JAPAN_EXIT_FACT_COLUMN: ("Автомобиль вышел из Японии", "fact"),
-    CHINA_KOREA_ARRIVAL_COLUMN: ("Дата прибытия в порт перегруза", "fact"),
-    CHINA_EXIT_PLAN_COLUMN: ("Плановая дата выхода из порта перегруза", "plan"),
-    CHINA_EXIT_FACT_COLUMN: ("Автомобиль вышел из порта перегруза", "fact"),
-    RUSSIA_ARRIVAL_PLAN_COLUMN: ("Плановая дата прибытия в Россию", "plan"),
-    RUSSIA_ARRIVAL_FACT_COLUMN: ("Автомобиль прибыл в Россию", "fact"),
-    RELEASE_DATE_COLUMN: ("Автомобиль выпущен", "fact"),
-    CONTAINER_LOADING_FACT_COLUMN: ("Автомобиль погружен","fact"),
-}
-
-# Этапы для ответа по кнопке «Уточнить место дислокации груза».
-STAGES = [
-    {
-        "name": "Ожидается доставка автомобиля на ярд",
-        "plan": YARD_PLAN_COLUMN,
-        "fact": YARD_FACT_COLUMN,
-        "date_label": "Плановая дата доставки на ярд",
-    },
-    {
-        "name": "Ожидается выход из Японии",
-        "plan": JAPAN_EXIT_PLAN_COLUMN,
-        "fact": JAPAN_EXIT_FACT_COLUMN,
-        "date_label": "Плановая дата выхода из Японии",
-    },
-    {
